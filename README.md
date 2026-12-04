@@ -37,6 +37,10 @@ The 100% scores mostly showed the first tests were too easy, so I wrote 15 trap 
 
 Raising the confidence bar wouldn't have caught it; every miss scored 0.95 or higher. Checking the model against the records did: a second identical payment one minute later was sitting in the data. That became rule **BR-08**: if the records point to a different category than the model picked, the case goes to a person. Since then, no owed customer is contested without review in any test run.
 
+### Why not the bigger model?
+
+I also tried **Gemini 4 Hydrogen**, the larger model. It finished only 4 of the 15 traps before the free tier stopped answering it. On those 4 it made the same misread as Flash-Lite, though at a more honest 0.75 confidence instead of 0.95. It took about **150 seconds and 935 tokens per complaint, against Flash-Lite's 1 second and 292 tokens**. A dispute queue can't wait two and a half minutes per case, so the small model plus strict rules is the better design here. Partial results are in `results/gemini-4-hydrogen_ambiguous.jsonl`.
+
 ## How it works
 
 ```mermaid
@@ -115,7 +119,7 @@ python src/rescore.py                                           # rescore stored
 
 - **Synthetic data, one author.** The rules and the test cases were written by the same person, so they share assumptions, which flatters the scores. The next step would be shadow mode on a few hundred real, masked disputes, with analysts' decisions as the answer key.
 - **15 trap cases is a small sample.** Real complaints will have patterns I didn't think to write.
-- **BR-08 only catches what records can check.** A misread between "not received" and "refund not processed", when both fit the records, still gets through.
+- **BR-08 only catches what records can check.** It caught all three misreads here because each contradicted a record. A misread that fits the records equally well would still get through; the trap set has none, so that case is untested.
 - **The free tier is for prototyping.** Inputs on Google's free tier may be used to improve its products; production would need a paid tier with a data-processing agreement.
 - **The review screen has no login,** and it keeps the log in a local file.
 

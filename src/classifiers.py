@@ -75,9 +75,12 @@ def _api_key():
 
 
 class GeminiClassifier:
-    def __init__(self, model="gemini-3.5-flash-lite", pause_seconds=4.0, max_retries=5):
+    def __init__(self, model="gemini-3.5-flash-lite", pause_seconds=4.0, max_retries=5, timeout_seconds=600):
         from google import genai
-        self.client = genai.Client(api_key=_api_key())
+        from google.genai import types
+        # Without a timeout, one hung request can freeze a run indefinitely (seen with Hydrogen on Day 5).
+        self.client = genai.Client(api_key=_api_key(),
+                                   http_options=types.HttpOptions(timeout=timeout_seconds * 1000))
         self.model = model
         self.name = model
         self.pause = pause_seconds
@@ -91,8 +94,9 @@ class GeminiClassifier:
                 self.calls += 1
                 return self.client.interactions.create(model=self.model, store=False, **kwargs)
             except Exception as e:                      # rate limit or transient error
-                msg = str(e)
-                if attempt == self.max_retries - 1 or not any(s in msg for s in ("429", "RESOURCE_EXHAUSTED", "503", "500", "UNAVAILABLE")):
+                msg = f"{type(e).__name__} {e}"     # a timeout's message can be empty; its class name isn't
+                if attempt == self.max_retries - 1 or not any(s in msg for s in ("429", "RESOURCE_EXHAUSTED", "503", "500", "UNAVAILABLE",
+                                                                                 "timed out", "Timeout", "timeout")):
                     raise
                 time.sleep(delay)
                 delay = min(delay * 2, 120)
