@@ -2,6 +2,8 @@
 
 A working prototype that reads payment disputes for a payment aggregator, sorts them, gathers the evidence, recommends an action, drafts the response, and hands anything risky to a person. It's tested against 255 labelled cases, so every claim below has a number behind it.
 
+**[Try the live demo →](https://ai-dispute-triage.streamlit.app)** (the analyst review screen, no sign-up)
+
 **AI reads, code decides.** The language model (Google Gemini) only does two things: it classifies the complaint and drafts the reply. Whether the customer is owed money, what action to take and who must review it are all decided by business rules in plain Python, from the transaction records. A complaint can't talk its way to a refund.
 
 > All data is synthetic. No real customer, merchant or bank data is used anywhere.

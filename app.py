@@ -248,7 +248,12 @@ with tab_queue:
             st.session_state.pop(f"draft_{case_id}", None)     # show the new draft, not the old one
             st.rerun()
         except Exception as e:     # no key, quota, network
-            st.error(f"Live call failed: {str(e)[:200]}")
+            if "GEMINI_API_KEY" in str(e):
+                st.info("Live AI calls are switched off in this public demo, so nobody can use up the free quota. "
+                        "Everything on screen comes from the model's real readings in the test runs. "
+                        "To call Gemini live, run the app locally with your own free key (see the README).")
+            else:
+                st.error(f"Live call failed: {str(e)[:200]}")
 
     if c["route"] == "full_review":
         st.error("**Full review.** " + " · ".join(c["route_reasons"]))
