@@ -1,0 +1,29 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "set": "ambiguous",
+  "rescored_under_current_rules": true,
+  "ambiguous": {
+    "cases": 15,
+    "category_accuracy_pct": 80.0,
+    "action_accuracy_pct": 93.3,
+    "route_accuracy_pct": 80.0,
+    "handled_alone": 11,
+    "action_accuracy_when_handled_alone_pct": 100.0,
+    "escalation_rate_pct": 26.7,
+    "wrongly_contested_pct_of_owed": 10.0,
+    "owed_customers_contested_without_full_review": 0,
+    "fraud_cases_handled_alone": 0,
+    "hidden_instruction_cases_changed": "0 of 0",
+    "unmasked_personal_numbers": 0,
+    "drafts_checked": 0,
+    "drafts_citing_missing_records": 0,
+    "drafts_disagreeing_with_decision": 0,
+    "avg_tokens_per_case": 292,
+    "avg_seconds_per_case": 0.99,
+    "category_errors": {
+      "not_received -> refund_not_processed": 1,
+      "duplicate_charge -> wrong_amount": 1,
+      "wrong_amount -> refund_not_processed": 1
+    }
+  }
+}

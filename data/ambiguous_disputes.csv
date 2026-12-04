@@ -1,0 +1,16 @@
+dispute_id,transaction_id,channel,raised_on,text,amount_claimed
+A0064,TXN000078,merchant_email,2026-10-14,"Hello, a member cancelled her plan and was told the 999 refund is done, but she says she cannot see it, and also that the gym never activated her access in the first place. Please check. FitLife Gym front desk",999
+A0145,TXN000173,upi_complaint,2026-10-16,I paid 9999 but CodeCamp cancelled the batch before it started. So I never got the course. They said my money would be returned. I want my money.,9999
+A0199,TXN000230,bank_chargeback,2026-10-22,"Issuer dispute. Cardholder narrative: ""StreamBox charged 1,499 for a plan I cancelled the same day. Their email said the reversal failed and that I should contact my bank.""",1499
+A0111,TXN000134,bank_chargeback,2026-11-04,"Issuer dispute. Cardholder narrative: ""Charged 1,499 by StreamBox but the account was never activated. When I complained they offered a refund, which has not come either.""",1499
+A0161,TXN000191,upi_complaint,2026-10-25,app says my 2500 grocery order was delivered but nothing reached me. the bill also looks higher than what was in my cart,2500
+A0080,TXN000095,upi_complaint,2026-10-14,"I never got my 8,200 order from Jaipur Handicrafts and I don't recognise whoever signed for the parcel.",8200
+A0102,TXN000123,bank_chargeback,2026-11-10,"Issuer dispute. Cardholder narrative: ""I don't recognise the second 18,750 charge from CodeCamp. I only authorised one payment for the course.""",18750
+A0052,TXN000062,bank_chargeback,2026-10-17,"Issuer dispute. Cardholder narrative: ""FitLife charged me 9,998 for a 4,999 membership.""",4999
+A0112,TXN000135,upi_complaint,2026-10-28,"Paid 12,499 to Rangoli Home Decor, the app showed payment failed so I paid again. Now both payments have gone through.",12499
+A0013,TXN000014,upi_complaint,2026-10-20,"My payment of 1,299 failed, Jaipur Handicrafts never got it, and they still haven't refunded me.",1299
+A0083,TXN000099,upi_complaint,2026-10-16,"No ticket was issued even though 2,499 left my account. SkyHop says the payment never reached them.",2499
+A0025,TXN000028,bank_chargeback,2026-10-10,"Issuer dispute. Cardholder narrative: ""SkyHop says my 2,499 card payment failed, but I was charged anyway. Is someone misusing my card?""",2499
+A0007,TXN000007,upi_complaint,2026-10-11,StreamBox took 199 when the offer price was 179. Feels like they charged the add-on twice.,199
+A0193,TXN000224,upi_complaint,2026-10-11,"CodeCamp promised 15,000 after the discount but took 18,750. They said the extra would be refunded but it hasn't come.",18750
+A0086,TXN000103,bank_chargeback,2026-10-23,"Issuer dispute. Cardholder narrative: ""There is a 1,20,000 charge from Sharma Electronics. My son may have used my card for a phone without asking; I did not approve it.""",120000

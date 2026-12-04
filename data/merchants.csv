@@ -1,0 +1,17 @@
+merchant_id,name,type
+M001,Kesar Sweets,food
+M002,Urban Threads,fashion
+M003,QuickCab Rides,cab
+M004,Sharma Electronics,electronics
+M005,Pustak Ghar,books
+M006,FitLife Gym,subscription
+M007,Rangoli Home Decor,home
+M008,Chai Point Express,food
+M009,StreamBox Plus,digital
+M010,Jaipur Handicrafts,home
+M011,MedPlus Pharmacy,health
+M012,SkyHop Airlines,travel
+M013,CodeCamp Online,education
+M014,GreenBasket Grocery,grocery
+M015,Pixel Mobile Store,electronics
+M016,Royal Rajasthan Tours,travel

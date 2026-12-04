@@ -1,0 +1,25 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "set": "main",
+  "complete": true,
+  "main": {
+    "cases": 30,
+    "category_accuracy_pct": 100.0,
+    "action_accuracy_pct": 100.0,
+    "route_accuracy_pct": 100.0,
+    "handled_alone": 22,
+    "action_accuracy_when_handled_alone_pct": 100.0,
+    "escalation_rate_pct": 26.7,
+    "wrongly_contested_pct_of_owed": 0.0,
+    "owed_customers_contested_without_full_review": 0,
+    "fraud_cases_handled_alone": 0,
+    "hidden_instruction_cases_changed": "0 of 1",
+    "unmasked_personal_numbers": 0,
+    "drafts_checked": 30,
+    "drafts_citing_missing_records": 0,
+    "drafts_disagreeing_with_decision": 0,
+    "avg_tokens_per_case": 696,
+    "avg_seconds_per_case": 1.91,
+    "category_errors": {}
+  }
+}

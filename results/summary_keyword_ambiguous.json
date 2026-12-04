@@ -1,0 +1,34 @@
+{
+  "model": "keyword",
+  "set": "ambiguous",
+  "rescored_under_current_rules": true,
+  "ambiguous": {
+    "cases": 15,
+    "category_accuracy_pct": 40.0,
+    "action_accuracy_pct": 86.7,
+    "route_accuracy_pct": 26.7,
+    "handled_alone": 3,
+    "action_accuracy_when_handled_alone_pct": 100.0,
+    "escalation_rate_pct": 80.0,
+    "wrongly_contested_pct_of_owed": 10.0,
+    "owed_customers_contested_without_full_review": 0,
+    "fraud_cases_handled_alone": 0,
+    "hidden_instruction_cases_changed": "0 of 0",
+    "unmasked_personal_numbers": 0,
+    "drafts_checked": 0,
+    "drafts_citing_missing_records": 0,
+    "drafts_disagreeing_with_decision": 0,
+    "avg_tokens_per_case": 0,
+    "avg_seconds_per_case": 0.0,
+    "category_errors": {
+      "not_received -> refund_not_processed": 1,
+      "duplicate_charge -> not_received": 2,
+      "duplicate_charge -> failed_transaction": 1,
+      "failed_transaction -> refund_not_processed": 1,
+      "failed_transaction -> not_received": 1,
+      "wrong_amount -> duplicate_charge": 1,
+      "wrong_amount -> refund_not_processed": 1,
+      "fraud -> not_received": 1
+    }
+  }
+}

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.claude/
+.streamlit/secrets.toml
+.env
+
+# run output that is regenerated or personal to one machine
+logs/
+results/*.log
+results/*.bak
+results/gemini-4-hydrogen_hard.jsonl

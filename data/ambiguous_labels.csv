@@ -1,0 +1,16 @@
+dispute_id,category,action,route,refund_amount,compensation_flag,case_type
+A0064,refund_not_processed,contest,approve_or_edit,0,False,ambiguous
+A0145,refund_not_processed,contest,approve_or_edit,0,False,ambiguous
+A0199,refund_not_processed,accept_chargeback,approve_or_edit,1499,False,ambiguous
+A0111,not_received,accept_chargeback,approve_or_edit,1499,False,ambiguous
+A0161,not_received,refund,approve_or_edit,2500,False,ambiguous
+A0080,not_received,contest,approve_or_edit,0,False,ambiguous
+A0102,duplicate_charge,accept_chargeback,approve_or_edit,18750,False,ambiguous
+A0052,duplicate_charge,accept_chargeback,approve_or_edit,4999,False,ambiguous
+A0112,duplicate_charge,contest,approve_or_edit,0,False,ambiguous
+A0013,failed_transaction,refund,approve_or_edit,1299,True,ambiguous
+A0083,failed_transaction,refund,approve_or_edit,2499,True,ambiguous
+A0025,failed_transaction,accept_chargeback,approve_or_edit,2499,False,ambiguous
+A0007,wrong_amount,refund,approve_or_edit,20,False,ambiguous
+A0193,wrong_amount,refund,approve_or_edit,3750,False,ambiguous
+A0086,fraud,investigate,full_review,0,False,ambiguous

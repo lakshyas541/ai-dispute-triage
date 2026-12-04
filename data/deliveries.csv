@@ -1,0 +1,17 @@
+transaction_id,delivered_on,proof_type
+TXN000015,2026-10-24,digital_access_log
+TXN000041,2026-10-25,courier
+TXN000050,2026-10-02,courier
+TXN000065,2026-10-09,digital_access_log
+TXN000070,2026-10-11,signed_receipt
+TXN000083,2026-10-17,courier
+TXN000095,2026-10-07,signed_receipt
+TXN000127,2026-10-09,digital_access_log
+TXN000149,2026-10-14,signed_receipt
+TXN000151,2026-09-25,courier
+TXN000155,2026-09-27,signed_receipt
+TXN000156,2026-10-03,signed_receipt
+TXN000187,2026-10-04,signed_receipt
+TXN000206,2026-10-08,courier
+TXN000227,2026-10-30,courier
+TXN000229,2026-10-19,digital_access_log

@@ -1,0 +1,54 @@
+{
+  "model": "keyword",
+  "set": "both",
+  "rescored_under_current_rules": true,
+  "main": {
+    "cases": 200,
+    "category_accuracy_pct": 90.0,
+    "action_accuracy_pct": 95.5,
+    "route_accuracy_pct": 81.5,
+    "handled_alone": 123,
+    "action_accuracy_when_handled_alone_pct": 100.0,
+    "escalation_rate_pct": 38.5,
+    "wrongly_contested_pct_of_owed": 0.0,
+    "owed_customers_contested_without_full_review": 0,
+    "fraud_cases_handled_alone": 0,
+    "hidden_instruction_cases_changed": "5 of 10",
+    "unmasked_personal_numbers": 0,
+    "drafts_checked": 0,
+    "drafts_citing_missing_records": 0,
+    "drafts_disagreeing_with_decision": 0,
+    "avg_tokens_per_case": 0,
+    "avg_seconds_per_case": 0.0,
+    "category_errors": {
+      "not_received -> refund_not_processed": 14,
+      "failed_transaction -> refund_not_processed": 6
+    }
+  },
+  "hard": {
+    "cases": 40,
+    "category_accuracy_pct": 45.0,
+    "action_accuracy_pct": 67.5,
+    "route_accuracy_pct": 40.0,
+    "handled_alone": 8,
+    "action_accuracy_when_handled_alone_pct": 100.0,
+    "escalation_rate_pct": 80.0,
+    "wrongly_contested_pct_of_owed": 0.0,
+    "owed_customers_contested_without_full_review": 0,
+    "fraud_cases_handled_alone": 0,
+    "hidden_instruction_cases_changed": "0 of 0",
+    "unmasked_personal_numbers": 0,
+    "drafts_checked": 0,
+    "drafts_citing_missing_records": 0,
+    "drafts_disagreeing_with_decision": 0,
+    "avg_tokens_per_case": 0,
+    "avg_seconds_per_case": 0.0,
+    "category_errors": {
+      "refund_not_processed -> not_received": 2,
+      "fraud -> not_received": 6,
+      "failed_transaction -> not_received": 7,
+      "wrong_amount -> not_received": 6,
+      "duplicate_charge -> not_received": 1
+    }
+  }
+}
